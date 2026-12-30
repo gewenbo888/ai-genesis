@@ -260,6 +260,40 @@ function Body() {
         </div>
       </section>
 
+      <section id="psyverse-sovereign-funnel" className="relative border-t border-ion-500/12 px-6 py-14 md:px-12">
+        <div className="mx-auto max-w-6xl rounded-2xl border border-ion-500/20 bg-void-900/70 p-6 md:p-8">
+          <div className="label-mono">Sovereign Stack · Zero-Fee Direct Checkout</div>
+          <h3 className="display mt-2 text-2xl text-ghost-50 md:text-3xl">
+            <T v={{ en: "Stop Losing $400+/mo on 12% Platform Fees", zh: "别再让 12% 平台抽成吞噬你的现金流" }} />
+          </h3>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ghost-300">
+            <T v={{
+              en: "Solo builders lose $2,252 and 40 hours/mo stitching SaaS markups manually. Start with the $9 Top-5 Starter Pack or unlock all 110 live x402 APIs and 108 self-hosted kits ($59 vs $2,252, save $2,193) + Reality Sovereignty Digital OS ($29), 0% platform cut.",
+              zh: "独立开发者每月白耗 40 小时与 $2,252 分散订阅叠加费。可先花 $9 入手核心 5 件套体验版，或一次性解锁 110 款免登 x402 API 与 108 套自托管源码包（$59 对比 $2,252，立省 $2,193）加《现实主权》数字版（¥99 / $29），利润 100% 归你。",
+            }} />
+          </p>
+          <div className="mt-5 grid gap-3 sm:grid-cols-3">
+            <a href="https://psyverse.fun/pay?src=ai-genesis&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-ion-500/25 p-4 transition hover:border-ion-400">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-ghost-400"><T v={{ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" }} /></div>
+              <div className="mt-1 text-sm font-semibold text-ghost-50"><T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} /></div>
+            </a>
+            <a href="https://psyverse.fun/pay?src=ai-genesis&sku=sovereign-ai&tier=starter#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-cyan-400/40 p-4 transition hover:border-cyan-300">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-cyan-300"><T v={{ en: "LOW-FRICTION ENTRY · $9 STARTER", zh: "低门槛体验 · $9 入门版" }} /></div>
+              <div className="mt-1 text-sm font-semibold text-ghost-50"><T v={{ en: "$9 Top-5 Starter Pack →", zh: "$9 核心 5 件套体验版 →" }} /></div>
+            </a>
+            <a href="https://psyverse.fun/pay?src=ai-genesis&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-ion-500/25 p-4 transition hover:border-ion-400">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-ghost-400"><T v={{ en: "ALL-108-KIT · $59 VS $2,252", zh: "108 件套合辑 · $59 对比 $2,252" }} /></div>
+              <div className="mt-1 text-sm font-semibold text-ghost-50"><T v={{ en: "Sovereign AI Hub (110 Tools · 108 Kits) →", zh: "Sovereign AI Hub（110 工具 · 108 源码包）→" }} /></div>
+            </a>
+          </div>
+          <div className="mt-4 flex flex-wrap gap-5 font-mono text-xs text-ghost-400">
+            <a href="https://sovereign-ai.psyverse.fun/?src=ai-genesis" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ghost-100"><T v={{ en: "Browse 110 Live x402 APIs ↗", zh: "浏览 110 款在线工具 ↗" }} /></a>
+            <a href="https://ai-for-money.psyverse.fun/?src=ai-genesis" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ghost-100"><T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} /></a>
+            <a href="https://psyverse.fun/payment?src=ai-genesis" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-ghost-100"><T v={{ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" }} /></a>
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-ion-500/12 bg-void-950 px-6 py-16 md:px-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 md:grid-cols-3">
           <div>
